@@ -32,6 +32,7 @@
       "@src/domain/*": ["./src/domain/*"],
       "@src/data/*": ["./src/data/*"],
       "@src/assets/*": ["./src/assets/*"],
+      "@src/presentation/components/features/*": ["./src/presentation/components/features/*"]
     }
   },
   "include": ["src"]
