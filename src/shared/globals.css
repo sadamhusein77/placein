@@ -54,3 +54,9 @@ body {
   --color-text-secondary: #64748b;
   --color-border: #e2e8f0;
 }
+
+/* Leaflet CSS */
+.leaflet {
+  height: 100%;
+  width: 100%;
+}
